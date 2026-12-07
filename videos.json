@@ -180,6 +180,11 @@
     "type": "Dance Performance"
   },
   {
+    "id": "JWIHbVbzrAI",
+    "title": "GENIC /「LifE!!」Official Music Video【4K】",
+    "type": "MV"
+  },
+  {
     "id": "YHiVEyG0iK4",
     "title": "祝！日本武道館決定記念！ GENIC /「GENIC LIVE TOUR 2024 N_G」",
     "type": "Live"
@@ -235,6 +240,11 @@
     "type": "Live"
   },
   {
+    "id": "BOjmJHm1FFU",
+    "title": "GENIC / 夏恋 (Memories of Summer '19 Music Video)",
+    "type": "MV"
+  },
+  {
     "id": "T47lCyx3q5Q",
     "title": "GENIC /「TALK」（GENIC LIVE 2023 -Flavors- Special Edition）",
     "type": "Live"
@@ -258,6 +268,16 @@
     "id": "I23m4zb0i2w",
     "title": "GENIC /「SUN COMES UP」（GENIC LIVE 2023 -Flavors- Special Edition）",
     "type": "Live"
+  },
+  {
+    "id": "tvSSwLC9s2I",
+    "title": "GENIC / SUN COMES UP (Music Video)",
+    "type": "MV"
+  },
+  {
+    "id": "JstG0pvIa2Q",
+    "title": "GENIC / SUN COMES UP (Official Dance Practice)",
+    "type": "Dance Practice"
   },
   {
     "id": "698ODwBw2p4",
@@ -405,6 +425,11 @@
     "type": "Live"
   },
   {
+    "id": "zqK8LcZu7QA",
+    "title": "GENIC / Celebration (Lyric Video)",
+    "type": "Lyric Video"
+  },
+  {
     "id": "7eK3NCWR3JI",
     "title": "GENIC / FUTURES (Dance Video)",
     "type": "Dance Performance"
@@ -430,6 +455,11 @@
     "type": "Dance Practice"
   },
   {
+    "id": "Mp2l1RS5z2o",
+    "title": "GENIC / UPDATE (Official Dance Practice)",
+    "type": "Dance Practice"
+  },
+  {
     "id": "kzDONBRnIqE",
     "title": "Time goes by (covered by 金谷鞠杏&宇井優良梨 from GENIC)",
     "type": "Cover"
@@ -440,8 +470,23 @@
     "type": "Session"
   },
   {
+    "id": "mpOVYyZlIKc",
+    "title": "GENIC / 抱きしめたら (Music Video)",
+    "type": "MV"
+  },
+  {
     "id": "49Y5uR015tI",
     "title": "GENIC /READY GO( avex management Special  Live 2020.03.08)",
+    "type": "Live"
+  },
+  {
+    "id": "4VghUTElMUM",
+    "title": "GENIC Live Circuit 2020 -Final- on YouTube",
+    "type": "Live"
+  },
+  {
+    "id": "_cWX3q6M6NY",
+    "title": "GENIC / HISTORIES (GENIC Premium Showcase 2019 at TSUTAYA O-WEST)",
     "type": "Live"
   },
   {
