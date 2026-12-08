@@ -119,10 +119,9 @@
           Math.floor(Math.random() * videos.length)
         ];
 
-window.location.replace(
-  'https://m.youtube.com/watch?v=' +
-  encodeURIComponent(video.id)
-);
+window.location.href =
+  'https://www.youtube.com/watch?v=' +
+  encodeURIComponent(video.id);
 
       } catch (error) {
         document.getElementById('message').textContent =
